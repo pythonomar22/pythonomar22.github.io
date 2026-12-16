@@ -1,0 +1,19 @@
+{
+  "kind": "write",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Handwrite this math as pen strokes:\n\\frac{n-3}{n-1}",
+      "reasoning_content": null,
+      "tool_calls": null
+    },
+    {
+      "role": "assistant",
+      "content": "075010080077077042081036088034097039122075\n150054164051\n227023234021243024244030234040261067254074228081\n010105112108154105307086323085333088\n076161081183079195087178094170104164116165126169133176139187142201\n161170208156\n254143260172268195",
+      "reasoning_content": null,
+      "tool_calls": null
+    }
+  ],
+  "reasoning_effort": "none",
+  "tools": null
+}

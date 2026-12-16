@@ -1,0 +1,4 @@
+round,prompts,blank,continuation,tries,ocr_correct,all_four_correct,at_least_two_judges,judged_and_correct,no_correct_in_judged,under_045,prompts_contributing,pairs_over_045,extra_ocr_pairs,write_pairs,continuation_pairs,total_pairs,train_pairs,validation_pairs,updates
+1,1200,600,600,4800,3911,778,1200,1110,90,316,775,1165,0,668,497,1165,1130,35,142
+2,1200,600,600,4800,3981,860,1200,1092,108,494,684,871,124,567,428,995,965,30,121
+3,1500,750,750,6000,5002,1093,1386,1270,116,678,681,855,142,591,406,997,967,30,121

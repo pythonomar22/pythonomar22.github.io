@@ -1,0 +1,9 @@
+run,step,writes_right_of_100,finishes_line_of_100,reads_of_200,knowledge_of_400,math_of_100,instructions_of_60,tools_of_40
+stopped,0,,,,329,95,46,35
+stopped,1980,43,48,21,324,91,40,36
+stopped,3960,53,61,37,303,86,30,35
+final,0,,,,329,95,46,35
+final,2200,36,40,16,320,96,44,36
+final,4400,58,60,53,328,96,42,35
+final,6600,64,60,59,327,95,41,37
+final,11000,69,65,71,326,97,45,35

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img" aria-labelledby="saving-title saving-detail" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16">
+  <title id="saving-title">Handwriting tokens across 86,945 writing examples</title>
+  <desc id="saving-detail">Without stroke simplification, 86,945 writing examples needed 58,949,795 tokens. With simplification they needed 14,901,279, saving 44,048,516 tokens (74.72%). Scaling, rounding and duplicate removal were the same in both cases.</desc>
+  <style>
+    text {font-variant-numeric: tabular-nums}
+    .heading,.amount {font-size:17px}
+    .count {font-size:15px}
+    @media (max-width: 500px) {
+      text,.amount {font-size:14px}
+      .heading {font-size:15px}
+      .count {font-size:13px}
+    }
+    @media (max-width: 315px) {
+      .heading {font-size:14px}
+      .count,.amount {font-size:12px}
+      .saving {font-size:13px}
+    }
+  </style>
+  <rect x="0" y="0" width="100%" height="100%" fill="#fff"/>
+  <text class="heading" x="0" y="18" font-weight="600" fill="#172033">Handwriting tokens</text>
+  <text class="count" x="100%" y="18" text-anchor="end" fill="#57647a">86,945 examples</text>
+  <g>
+    <text x="0" y="58" fill="#596982" font-weight="550">Without simplification</text>
+    <rect x="0" y="68" width="100.00000000%" height="34" rx="2" fill="#596982"/>
+    <text class="amount" x="11" y="91" fill="#fff" font-weight="600">58.95M</text>
+  </g>
+  <g>
+    <text x="0" y="132" fill="#244bc1" font-weight="550">With simplification</text>
+    <rect x="0" y="142" width="25.27791488%" height="34" rx="2" fill="#244bc1"/>
+    <text class="amount" x="11" y="165" fill="#fff" font-weight="600">14.90M</text>
+  </g>
+  <g stroke="#7286bc" stroke-width="1.3" fill="none">
+    <line x1="27.27791488%" x2="99.7%" y1="159" y2="159"/>
+    <line x1="27.27791488%" x2="27.27791488%" y1="151" y2="167"/>
+    <line x1="99.7%" x2="99.7%" y1="151" y2="167"/>
+  </g>
+  <text class="saving" x="63.48895744%" y="164.5" fill="#244bc1" font-weight="600" text-anchor="middle" stroke="white" stroke-width="11" stroke-linejoin="round" paint-order="stroke">44.05M saved (75%)</text>
+</svg>

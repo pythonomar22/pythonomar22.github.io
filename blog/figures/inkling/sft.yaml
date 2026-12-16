@@ -1,0 +1,42 @@
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+model_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+use_peft: true
+lora_r: 8
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: [q_proj.linear, k_proj.linear, v_proj.linear, relative_position_bias.linear, o_proj.linear, gate_up_proj, down_proj]
+merge_expert_lora_on_save: true
+
+dataset:
+- /mnt/halo/data/practice.parquet
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+tools_field: tools
+assistant_message_template: "<|message_model|>"
+test_size: 0.002
+dataset_num_proc: 8
+
+packing: true
+max_length: 4096
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 1
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+learning_rate: 1.2e-04
+lr_scheduler_type: cosine
+warmup_steps: 0.03
+num_train_epochs: 1.0
+max_steps: 11000
+
+output_dir: /mnt/halo/checkpoints/sft
+save_steps: 2200
+save_total_limit: 5
+resume_from_checkpoint: true
+overwrite_output_dir: true
+logging_steps: 10
+report_to: none
