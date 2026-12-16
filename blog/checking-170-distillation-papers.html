@@ -29,8 +29,6 @@
 
       <p>Across papers, the median gain over the untrained student is about 10 points, and a third of those gains clear even the most pessimistic noise floor you can apply to a single benchmark. Vanilla on-policy distillation earns its place in the recipes. So to be clear, the question is only about the layer of variants on top.</p>
 
-      <h3>Can the benchmarks measure a 1.6 point improvement?</h3>
-
       <p><a href="https://artofproblemsolving.com/wiki/index.php/American_Invitational_Mathematics_Examination" target="_blank" rel="noopener">AIME24</a>, the most popular benchmark in this literature, has 30 problems.</p>
 
       <p>If a model solves each problem with probability around 0.4, the standard deviation of its score from problem sampling alone is sqrt(0.4 * 0.6 / 30), which is about 9 points. So a 95% confidence interval on a single AIME24 score is about plus or minus 17.5 points. The typical paper is claiming a 1.6 point win inside that.</p>
@@ -53,8 +51,6 @@
 
       <p>Many benchmarks in ML/AI/LLM research that the community uses are now quite small , so this is far from unknown to the general research community, having whole papers dedicated to discussing it <a href="https://arxiv.org/abs/2411.00640" target="_blank" rel="noopener">Miller 2024</a>, <a href="https://arxiv.org/abs/2504.07086" target="_blank" rel="noopener">Hochlehnert et al. 2025</a>. It’s one thing to understand this abstractly, but something else to see the scientific literature treat it as if it did not exist : the majority of papers in this corpus report no uncertainty whatsoever, with bolded 1.6 point wins on 30 problems.</p>
 
-      <h3>At least compare numbers between different papers?</h3>
-
       <p>In an initial attempt to pool scores for “the same model” across the different papers I got spreads of 50 points in some cells.</p>
 
       <p>The string “Qwen3-8B” in a results table can refer to either the base pretrained checkpoint or the hybrid with thinking enabled or the hybrid with thinking disabled or the Instruct-2507 released version of the model with avg@16 or pass@16 evaluated in a standard or agentic harness . Pooling all those together and declaring the result as “irreproducibility” was simply me being careless.</p>
@@ -66,8 +62,6 @@
       <p>Those bare rows range from 21 to 76, and three of them that appeared as outliers actually corresponded upon close inspection of the papers: the first used thinking disabled (25.4), the second an 8k generation cap (38.3), the third a 16k generation cap (58.1). The three numbers are correct according to the source material. Just not directly comparable to the others’ tables, and this is not indicated anywhere. 42 of 63 papers do not indicate whether thinking mode was enabled. Only 12 out of 63 fully specify their sampling parameters in the main text.</p>
 
       <p>Conversely, if the name that is printed refers to a specific checkpoint, then the numbers are correct, agreeing within roughly a point with each other (std 0.9 to 1.5 across labs): For the ones specifying the thinking mode, the performance for Qwen3-8B on AIME24 ranges from 74.2 to 76.5 across five papers. If we restrict our attention to the cases where everything carefully disclosed across papers are the same, the residual cross lab spread becomes about 0.6 to 2.3 points depending on the table cell.</p>
-
-      <h3>Do different variants compete against each other?</h3>
 
       <p>45 of 63 papers I reviewed mentions at least one competing 2026 variant in their related work section. Some explicitly mention one as “the closest prior work.” Yet when they compare them in their result tables, these opponents turn into the same 2024 epoch baselines that every other paper compares against: SFT, <a href="https://arxiv.org/abs/2306.13649" target="_blank" rel="noopener">GKD</a>, vanilla OPD, SDPO, <a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener">GRPO</a>.</p>
 
