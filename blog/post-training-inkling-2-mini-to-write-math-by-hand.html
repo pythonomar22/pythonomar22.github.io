@@ -105,7 +105,7 @@
 
         <p><strong>The biggest reason to me is that combining reasoning and freehand writing in one model would let us train it end-to-end on real tutoring data. If I tell you “this angle is equal to this one,” half of my explanation is in the two circles I just drew on your diagram. I can represent those circles, an arrow on a graph or a hint scribbled in the margin exactly the way I represent handwriting below. Given the student’s page and the conversation so far, a model trained on synchronized audio and pen strokes could learn where to draw each circle and when to say “this.”</strong></p>
 
-        <p>I view a lot of these considerations similar to TTS vs <a href="https://arxiv.org/abs/2410.00037">S2S models</a>. But the takeaway is that there is a case for exploring whether a language model can learn to hold a pen natively.</p>
+        <p>I view a lot of these considerations similar to TTS vs S2S models. But the takeaway is that there is a case for exploring whether a language model can learn to hold a pen natively.</p>
 
         <p>Prompting LLMs to draw. <a href="https://arxiv.org/abs/2411.17673">SketchAgent</a> keeps a pretrained LLM and tries to get it to draw through prompting. It gives the model a small 50x50 grid, and a sketching language, and some in-context examples in the prompt describing what to draw. The output from the LLM is a sequence of strokes given as a list of coordinates (x8y6, x6y7,….) along with t values indicating when along the curve each point is reached. There are some post-processing rendering steps to make the strokes more human-like. The authors note a few limitations of this setup:</p>
 
